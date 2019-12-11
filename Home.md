@@ -26,9 +26,10 @@ VPN接続中は不要な通信は、下記「VPN設定のデメリット」に�
 ![GooglePlay](https://user-images.githubusercontent.com/52397203/68820237-fbc0cb80-06cd-11ea-91f3-16a589e54920.jpg "GooglePlay") 
 ![AppStore](https://user-images.githubusercontent.com/52397203/68820238-fbc0cb80-06cd-11ea-9018-3e29fc2933c0.jpg "AppStore")
 ### 2. プロファイルを用意  
-[client-config-sp.ovpn](#client-config-spovpn) の内容を拡張子「.ovpn」の形で保存後、ovpnファイルを移動または内容のコピー＆ペーストを行い、スマートフォン上にて閲覧できるようにしてください。  
+[client-config-sp.ovpn](#client-config-spovpn) のテキスト内容を拡張子「.ovpn」の形で保存後、ovpnファイルを移動または内容のコピー＆ペーストなどの方法でスマートフォン上にて閲覧できるようにしてください。※方法は自由です。  
 SlackやMailで送るなど、各々楽な方法で構いませんが、宛先ミスには気を付けてください。  
-ファイル名は変更して構いませんが、拡張子は変えないでください。（例：hoge.ovpn）  
+ファイル名は変更して構いませんが、拡張子は変えないでください。
+（例："hoge.ovpn" など）  
   
 ### 3. アプリでプロファイルをインポート  
 アプリを起動します。  
